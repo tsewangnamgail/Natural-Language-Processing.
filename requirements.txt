@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pdfplumber
+nltk
+gensim
+scikit-learn
+pandas
+python-multipart
